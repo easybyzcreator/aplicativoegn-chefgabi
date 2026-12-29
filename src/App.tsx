@@ -1100,8 +1100,9 @@ export default function App() {
                   </h3>
                   <div className="my-3">
                     <span className="text-3xl sm:text-4xl font-black text-[#613C26] tracking-tight">
-                      12x de R$ 138,90
+                      R$ 138,90
                     </span>
+                    <span className="text-base font-bold text-[#859159]">/mês</span>
                   </div>
                 </div>
                 <p className="text-xs sm:text-sm text-[#424733]/90 bg-[#F0F0F0] p-3.5 rounded-xl border border-[#A38C66]/20 leading-relaxed mt-2">
